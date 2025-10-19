@@ -1,0 +1,27 @@
+.main{
+    color: green;
+    position: relative;
+    align-content: center;
+    justify-content: center;
+    display: flex;
+    outline:  2px solid black;
+}
+
+.sub{
+    font-size: medium;
+    margin-bottom: 1em;
+    flex-direction: column;
+    outline: 1px solid black;
+    padding: 30px;
+    align-content: center;
+    justify-content: center;
+}
+
+
+.button{
+    width: 50%;
+    height: 25px;
+    position: relative;
+    margin-top: 2rem;
+    margin-left: 1rem;
+}
